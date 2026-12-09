@@ -1,0 +1,5 @@
+
+# Service account keys: never commit
+service-key.json
+credentials.json
+*-service-account*.json
