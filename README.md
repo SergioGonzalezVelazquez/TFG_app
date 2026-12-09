@@ -2,6 +2,9 @@
 
 # STOPMiedo
 
+> [!IMPORTANT]
+> **Repositorio histórico.** Este es el código original del TFG (2020) y ya no se mantiene. La nueva versión de STOPMiedo se desarrolla en [SergioGonzalezVelazquez/STOPMiedo](https://github.com/SergioGonzalezVelazquez/STOPMiedo). El proyecto de Firebase que usaba esta versión ha sido cerrado.
+
 <p style='text-align: justify; padding-right: 13em;'> 
 STOPMiedo es una herramienta que pretende ayudar a las personas que sufren amaxofobia, o miedo a conducir, a superar la ansiedad al volante, mediante la aplicación del método terapéutico de la <strong>Desensibilización Sistemática (DS)</strong>.
 </p>
