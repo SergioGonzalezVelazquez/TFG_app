@@ -9,8 +9,8 @@
   "author": "Sergio González Velázquez",
   "license": "ISC",
   "dependencies": {
-    "firebase": "^7.14.0",
-    "firebase-admin": "^8.10.0"
+    "firebase": "^7.24.0",
+    "firebase-admin": "^14.7.0"
   }
 }
  
